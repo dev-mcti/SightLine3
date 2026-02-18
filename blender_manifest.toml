@@ -1,0 +1,24 @@
+# blender_manifest.toml — SightLine³
+schema_version = "1.0.0"
+
+# MUST remain ASCII and lowercase for Blender's import rules
+id = "sightline3"
+
+# Public-facing name — branding can include the superscript
+name = "SightLine³"
+
+version = "1.0.0"
+tagline = "TwinRay™ visual camera solving from a single image"
+
+type = "add-on"
+maintainer = "Momentum Creative Technology Inc. <dev@momentumcreativetech.ca>"
+blender_version_min = "4.4.0"
+
+license = ["GPL-3.0-or-later"]
+
+tags = ["3D View", "Camera", "Modeling", "Utility"]
+
+# Optional metadata for later releases:
+# website = "https://momentumcreativetech.ca"
+# doc_url = "https://your-docs.example"
+# tracker_url = "https://your-issues.example"
